@@ -8,7 +8,8 @@
 
 
 [
-![image](https://github.com/user-attachments/assets/72cb6cec-1c3d-48b2-a297-732f23a2dd11)
+![image](https://github.com/user-attachments/assets/a7b18207-943e-423c-9fec-77568776a941)
+
 ](https://github.com/dkmattiUCLL/IT-Landscape/wiki/0.-Navigatie-menu)
 
 
