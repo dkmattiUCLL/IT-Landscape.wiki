@@ -6,11 +6,9 @@
 
 ![image](https://github.com/user-attachments/assets/9c700abb-f18e-42e5-b135-a09f3a576755)
 
-
 [
-![image](https://github.com/user-attachments/assets/a7b18207-943e-423c-9fec-77568776a941)
-
-](https://github.com/dkmattiUCLL/IT-Landscape/wiki/0.-Navigatie-menu)
+![image](https://github.com/user-attachments/assets/09ce3cae-642f-4c1d-be17-6e8943945597)]
+(https://github.com/dkmattiUCLL/IT-Landscape/wiki/0.-Navigatie-menu)
 
 
 
