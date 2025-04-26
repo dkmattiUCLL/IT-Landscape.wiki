@@ -8,7 +8,7 @@
  Hier vind je een scala aan informatie over verschillende concepten en applicaties. Om te beginnen met doorlopen van de wiki navigeer je eerst naar het Navigatie Menu. Daar staat de structuur duidelijk opgedeeld, en kan je verder navigeren doorheen de rest van de wiki. <br>
 
 [
-![image](https://github.com/user-attachments/assets/fb4eea40-d386-4052-8461-8ac24a95fb46)
+![image](https://github.com/user-attachments/assets/1e740113-0039-4c6a-8f0d-8a9ca3dd0e70)
 ](https://github.com/dkmattiUCLL/IT-Landscape/wiki/0.-Navigatie-menu)
 
 
