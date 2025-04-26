@@ -11,7 +11,7 @@
 
 
 [
-![image](https://github.com/user-attachments/assets/1ac7c654-63d8-467f-b441-58fe49a2f08e)
+![image](https://github.com/user-attachments/assets/14128f1b-977d-4d3e-9877-ee30cd610205)
 ](https://github.com/dkmattiUCLL/IT-Landscape/wiki/0.-Navigatie-menu)
 
 
